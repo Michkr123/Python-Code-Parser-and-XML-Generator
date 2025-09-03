@@ -1,4 +1,4 @@
-# Implementační dokumentace k 1. úloze do IPP 2023/2024
+# Parser a generátor XML kódu v Pythonu
 
 **Jméno a příjmení:** Kryštof Michálek  
 **Login:** xmicha94
